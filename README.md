@@ -72,3 +72,15 @@ con los requisitos dados.
 ### Cobertura Jacoco
 ![img_5.png](img_5.png)
 ### Cobertura SonarQube
+![img_6.png](img_6.png)
+
+## Commandos necesarios
+- main
+
+      mvn clean install
+
+      mvn clean spring-boot:run
+
+- test
+
+      mvn clean test
