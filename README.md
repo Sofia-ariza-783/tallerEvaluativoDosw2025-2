@@ -3,10 +3,14 @@
 
 ## Diagramas
 - **Diagrama de contexto:**
+
 ![img.png](img.png)
+
 - **Diagrama de casos de uso:**
+
 ![img_1.png](img_1.png)
-- **Diagrama de Clases:** 
+- **Diagrama de Clases:**
+
 ![img_2.png](img_2.png)
 
 ## Patrones
